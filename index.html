@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>✨ Dream Planner</h1>
+        <p>Dream big. Plan smart. Achieve more.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Welcome to Your Dream Space 🌷</h2>
+            <p>Every big dream starts with a small step.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="totalGoals">0</h3>
+                <p>Total Goals</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="completedGoals">0</h3>
+                <p>Completed</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="activeGoals">0</h3>
+                <p>In Progress</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>🌟 Add Your Dream</h2>
+
+            <form id="goalForm">
+                <input type="text" id="goalTitle"
+                    placeholder="Enter your dream" required>
+
+                <textarea id="goalDescription"
+                    placeholder="Describe your dream"></textarea>
+
+                <label for="goalDeadline">Target Deadline</label>
+                <input type="date" id="goalDeadline" required>
+
+                <button type="submit">+ Add My Dream</button>
+            </form>
+        </section>
+
+        <section class="goals-section">
+            <h2>💗 My Goals</h2>
+            <div id="goalList"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with 💗 Dream Planner © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
